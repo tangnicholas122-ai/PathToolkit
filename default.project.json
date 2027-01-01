@@ -1,0 +1,6 @@
+{
+  "name": "PathToolkit",
+  "tree": {
+    "$path": "src/PathToolkit.luau"
+  }
+}

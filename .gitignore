@@ -1,0 +1,11 @@
+# Never commit place files: they hold the whole game
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Keys and local settings
+.env
+*.key
+
+.DS_Store
